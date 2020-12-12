@@ -53,8 +53,23 @@ img {
     font-size: xx-large;
 }
 
-#temp {
+#temp,
+#des,
+#error {
     margin: 30px auto;
+}
+
+#error,
+#des {
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+#error {
+    color: red;
+}
+
+#temp {
     border-radius: 16px;
     font-size: 32px;
     font-weight: 500;
@@ -72,7 +87,6 @@ img {
     font-style: italic;
     text-align: center;
     text-shadow: 2px 2px rgb(50 50 70 / 37%);
-    margin: 30px auto;
     font-size: xx-large;
     font-weight: bold;
 }
