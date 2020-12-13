@@ -6,10 +6,6 @@
         text-align: center;
     }
     
-    body {
-        font-family: 'montseratt', sans-serif;
-    }
-    
     main {
         min-height: 95vh;
         padding: 25px;
