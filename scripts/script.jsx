@@ -63,8 +63,8 @@ class CityForm extends React.Component {
      * @returns {Promise} The Promise object,containing the weather information converted to json
      */
     getInfo() {
-        let url = `${this.baseURL}weather?q=${this.state.city}&units=metric&APPID=${this.key}`;
-
+        let link = `${this.baseURL}weather?q=${this.state.city}&units=metric&APPID=${this.key}`;
+        let url = new URL(link);
         fetch(url)
             .then(response => {
                 if (response.ok) {
@@ -95,6 +95,10 @@ class CityForm extends React.Component {
      * @param {*} json The json passed form getInfo
      */
     dataRender(json) {
+        if(json.error){
+            showError(error);
+        }
+        else{
         this.setState({ showError: false, showResult: true });
         this.setState({
             description: json.weather[0].description, 
@@ -104,6 +108,7 @@ class CityForm extends React.Component {
             humid: json.main.humidity, 
             wind: json.wind.speed
         });
+    }
     }
 
     /**
