@@ -63,6 +63,7 @@ class CityForm extends React.Component {
 
     /**
      * @description This method uses Fetch and promise to retrieve json from the open wheather website and perform actions on it.
+     * If the response if a 200 ok then it returns the json else it throws an error and catch will send it to errorRender.
      * @returns {Promise} The Promise object,containing the weather information converted to json
      */
     getInfo() {
@@ -112,7 +113,8 @@ class CityForm extends React.Component {
     }
 
     /**
-     * @description This renders the components where the weather information will be put.
+     * @description This renders the components where the weather information will be put. 
+     * It creates the elements for the data that was taken in dataRender or errorRender depending if the get info threw an error or not.
      */
     render() {
         const styleResult = {
