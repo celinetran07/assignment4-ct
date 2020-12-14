@@ -18,11 +18,9 @@ function setup() {
  */
 class CityForm extends React.Component {
     /**
-     * 
      * @description This constructor initializes the state properties and other variable that will be needed further on the code like the api key.
      * It also calls the handle and submit function. 
      * @param {object} props The properties used for passing data form one component to another.
-     * 
      */
     constructor(props) {
         super(props)
@@ -43,7 +41,6 @@ class CityForm extends React.Component {
     }
 
     /**
-     * 
      * @description This method updates the state of the input.
      * @param {event} e The change event
      */
@@ -51,8 +48,7 @@ class CityForm extends React.Component {
         this.setState({ city: e.target.value });
     }
 
-    /**
-     * 
+    /** 
      * @description This method calls the getInfo method and surpresses any default behaviours.
      * @param {event} e The submit event
      */
@@ -86,7 +82,6 @@ class CityForm extends React.Component {
     }
 
     /**
-     * 
      * @description This will set the state of showError, showResult and errorMsg.
      * @param {error} error The error thrown from the getInfo
      */
@@ -96,7 +91,6 @@ class CityForm extends React.Component {
     }
 
     /**
-     * 
      * @description This will set the state of 5 variables with the weather information from the api as well as the icon link.
      * @param {*} json The json passed form getInfo
      */
